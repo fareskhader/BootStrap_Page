@@ -26,10 +26,7 @@ background-color:#ba4420 ;
 }
 
 @media screen and (min-width:0px) and (max-width:600px){
-     body
-  {
-    background-color: blue
-  }  
+     
    .d-hidden-block
    {
     display: block;
@@ -49,7 +46,18 @@ background-color:#ba4420 ;
 {
 font-size: 2rem;
 }
+.g_cols1
+{
+    grid-template-columns: 100%;
 
+}
+.cen
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
 
 }
 
@@ -70,6 +78,10 @@ font-size: 2rem;
 .f-size
 {
 font-size: 2.1rem;
+}
+.g_cols1
+{
+    grid-template-columns: 50% 50%;
 }
 
 }
