@@ -287,6 +287,10 @@ h6,
 .m-auto {
     margin: auto;
 }
+.bg_dark
+{
+    background-color: rgba(33, 37, 41, 1);
+}
 
 .mt-15 {
     margin-top: 15px;
