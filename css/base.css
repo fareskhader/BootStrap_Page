@@ -111,6 +111,10 @@ h6,
 .text-center {
     text-align: center;
 }
+.w-60
+{
+    width: 60%;
+}
 
 .text-right {
     text-align: right;
@@ -257,6 +261,16 @@ h6,
 }
 .py-6 {
     padding: 8rem 0;
+}
+.px-1
+{
+padding-left: 10px;
+padding-right: 10px;
+}
+
+.px-2
+{
+padding: 0 20px;
 }
 
 .px-4 {
@@ -454,6 +468,10 @@ background-color: white;
 .bc {
     border-color: #f4623a;
 }
+.bcb
+{
+    border-color: black;
+}
 .bc1
 {
     border-color: white;
@@ -472,6 +490,10 @@ background-color: white;
 
 .shadowing {
     box-shadow: 1px 1px;
+}
+.shadowing_2
+{
+    box-shadow: ;
 }
 
 /* =====================
